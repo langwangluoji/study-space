@@ -8,7 +8,7 @@
     "commit": "3c9f671760b1f3ffa95198d55a0b68a188d58144",
     "runUrl": "https://github.com/langwangluoji/study-space/actions/runs/38532698910"
   },
-  "updatedAt": "2026-12-19T22:16:27.819Z",
+  "updatedAt": "2026-12-20T01:09:56.459Z",
   "days": [
     {
       "date": "2026-10-14",
@@ -463,28 +463,28 @@
       "pv": 30,
       "uv": 29,
       "complete": true,
-      "observedAt": "2026-12-19T22:16:27.819Z"
+      "observedAt": "2026-12-20T01:09:56.459Z"
     },
     {
       "date": "2026-12-18",
       "pv": 12,
       "uv": 11,
       "complete": true,
-      "observedAt": "2026-12-19T22:16:27.819Z"
+      "observedAt": "2026-12-20T01:09:56.459Z"
     },
     {
       "date": "2026-12-19",
       "pv": 35,
       "uv": 15,
       "complete": true,
-      "observedAt": "2026-12-19T22:16:27.819Z"
+      "observedAt": "2026-12-20T01:09:56.459Z"
     },
     {
       "date": "2026-12-20",
-      "pv": 8,
-      "uv": 7,
+      "pv": 12,
+      "uv": 10,
       "complete": false,
-      "observedAt": "2026-12-19T22:16:27.819Z"
+      "observedAt": "2026-12-20T01:09:56.459Z"
     }
   ],
   "errors": []
