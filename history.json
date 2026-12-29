@@ -8,7 +8,7 @@
     "commit": "3c9f671760b1f3ffa95198d55a0b68a188d58144",
     "runUrl": "https://github.com/langwangluoji/study-space/actions/runs/38532698910"
   },
-  "updatedAt": "2026-12-28T20:52:22.104Z",
+  "updatedAt": "2026-12-29T03:44:57.366Z",
   "days": [
     {
       "date": "2026-10-14",
@@ -526,14 +526,14 @@
       "pv": 42,
       "uv": 31,
       "complete": true,
-      "observedAt": "2026-12-28T20:52:22.104Z"
+      "observedAt": "2026-12-29T03:44:57.366Z"
     },
     {
       "date": "2026-12-27",
       "pv": 40,
       "uv": 38,
       "complete": true,
-      "observedAt": "2026-12-28T20:52:22.104Z"
+      "observedAt": "2026-12-29T03:44:57.366Z"
     },
     {
       "date": "2026-12-28",
@@ -544,11 +544,16 @@
     },
     {
       "date": "2026-12-29",
-      "pv": 3,
-      "uv": 3,
+      "pv": 8,
+      "uv": 8,
       "complete": false,
-      "observedAt": "2026-12-28T20:52:22.104Z"
+      "observedAt": "2026-12-29T03:44:57.366Z"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "date": "2026-12-28",
+      "message": "The operation was aborted due to timeout"
+    }
+  ]
 }
